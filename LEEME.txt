@@ -1,0 +1,7 @@
+PAGINA PARA VALENTINA
+
+1. Descomprime el archivo ZIP completo.
+2. Abre valentina_site/index.html con Chrome.
+3. No separes index.html de la carpeta assets.
+4. La carpeta assets contiene las 8 fotografias originales renderizadas limpiamente desde tu PDF, sin la franja ni la marca de CamScanner.
+5. Para publicar, sube index.html y la carpeta assets juntas a GitHub Pages.
